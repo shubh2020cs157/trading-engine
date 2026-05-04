@@ -1,0 +1,11 @@
+build/
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.o
+*.a
+*.so
+docs/
